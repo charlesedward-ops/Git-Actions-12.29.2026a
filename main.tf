@@ -10,7 +10,7 @@ terraform {
 
   backend "s3" {
     bucket       = "gigolodatafiles2026dec01"
-    key          = "actionspractice"
+    key          = "actions/practice"
     region       = "us-east-1"
     use_lockfile = true
     encrypt      = true
